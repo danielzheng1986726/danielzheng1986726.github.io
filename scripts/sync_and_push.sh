@@ -4,6 +4,8 @@ set -e
 cd "$(dirname "$0")/.."
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:$PATH"
 PY=/Library/Frameworks/Python.framework/Versions/3.12/bin/python3
+# 2026-10-25：升级 macOS 27 后 /usr/local/bin/git（旧 Intel 版）报 bad CPU type 打不开，上面 PATH 又把它排在前面，所以 git 一律走系统自带的
+git() { /usr/bin/git "$@"; }
 $PY scripts/sync_writing.py
 $PY scripts/sync_videos.py
 $PY scripts/sync_podcast.py
