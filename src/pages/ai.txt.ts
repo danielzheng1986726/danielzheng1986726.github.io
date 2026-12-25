@@ -43,7 +43,7 @@ export async function GET() {
   lines.push('### 播客「在路上 | ON THE ROAD」 https://www.xiaoyuzhoufm.com/podcast/66cd42d8f78678cbe75bb69f');
   for (const e of podcast) lines.push(`- ${ymd(e.data.date)} ${e.data.title} · ${e.data.url}`);
   lines.push('');
-  lines.push('### 口播（每天一条，讲 HR 怎么用 AI）');
+  lines.push('### 口播（讲 HR 怎么用 AI）');
   for (const v of videos) lines.push(`- ${ymd(v.data.date)} ${v.data.title}${v.data.bvid ? ' · https://www.bilibili.com/video/' + v.data.bvid : ''}`);
   lines.push('');
   lines.push('## 联系');

@@ -19,7 +19,7 @@ const ymd = (d: Date) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart
     {podcast.map((e) => <li><span class="date">{ymd(e.data.date).slice(2)}</span><a href={e.data.url}>{e.data.title}</a><span class="cap">{e.data.minutes} 分钟</span></li>)}
   </ul>
   <h2>口播</h2>
-  <p class="sub">每天一条，讲 HR 怎么用 AI。有 B 站编号的能直接在这儿看，其余的点过去看。全部在 <a href="https://space.bilibili.com/20930172/lists">B 站的系列</a>。</p>
+  <p class="sub">讲 HR 怎么用 AI。有 B 站编号的能直接在这儿看，其余的点过去看。全部在 <a href="https://space.bilibili.com/20930172/lists">B 站的系列</a>。</p>
   <ul class="videos">
     {videos.slice(0, 3).map((v) => (
       <li>
